@@ -1,0 +1,595 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}EcoArable — Excellence Agricole Durable{% endblock %}
+
+{% block body %}
+<section class="hero-banner" role="banner">
+    <!-- FOND AVEC ANIMATION LUXUEUSE -->
+    <div class="luxury-background" aria-hidden="true">
+        <div class="luxury-particles-container"></div>
+        <div class="light-effects"></div>
+    </div>
+    
+    <!-- FOND PRINCIPAL -->
+    <div class="hero-banner__bg" aria-hidden="true">
+        <img
+            src="{{ asset('images/image1.jpg') }}"
+            alt="Champ agricole moderne"
+            class="hero-banner__img"
+            loading="eager"
+        >
+        <div class="hero-overlay"></div>
+    </div>
+
+    <!-- BARRE SUPÉRIEURE -->
+    <header class="hero-banner__header" role="banner">
+        <div class="hero-banner__header-inner">
+            <!-- LOGO ET ECOARABE DANS LA BARRE -->
+            <a href="{{ path('app_home') }}" class="hero-banner__brand" aria-label="EcoArable accueil">
+                <img src="{{ asset('images/image2.png') }}" alt="Logo EcoArable" class="hero-banner__logo-img">
+                <span class="hero-banner__brand-name">ECOARABLE</span>
+                <span class="hero-banner__agriculture">AGRICULTURE</span>
+            </a>
+            
+            <!-- NAVIGATION -->
+            <nav class="hero-banner__nav" id="hero-nav" aria-label="Navigation principale">
+                <ul class="hero-banner__nav-list">
+                    <li><a href="#apropos" class="hero-banner__nav-link">À PROPOS</a></li>
+                    <li><a href="#tutoriel" class="hero-banner__nav-link">TUTORIEL</a></li>
+                    
+                    <!-- MATÉRIELS -->
+                    <li class="hero-banner__nav-item--dropdown">
+                        <a href="#materiels" class="hero-banner__nav-link">MATÉRIELS</a>
+                        <ul class="hero-banner__dropdown" aria-hidden="true">
+                            <li><a href="#materiels-a-propos">À propos</a></li>
+                            <li><a href="#materiels-vente">Vente</a></li>
+                            <li><a href="#materiels-location">Location</a></li>
+                        </ul>
+                    </li>
+                    
+                    <!-- PRODUITS -->
+                    <li class="hero-banner__nav-item--dropdown">
+                        <a href="#produits" class="hero-banner__nav-link">PRODUITS</a>
+                        <ul class="hero-banner__dropdown" aria-hidden="true">
+                            <li><a href="#produits-a-propos">À propos</a></li>
+                            <li><a href="#produits-vente">Vente</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="#contact" class="hero-banner__nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+            
+            <!-- BOUTONS CONNEXION -->
+            <div class="hero-banner__actions">
+                <a href="#connexion" class="hero-banner__action-link">SE CONNECTER</a>
+                <span class="hero-banner__action-sep" aria-hidden="true"></span>
+                <a href="#inscrire" class="hero-banner__action-link">S'INSCRIRE</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <div class="hero-banner__content">
+        <!-- TITRE PRINCIPAL -->
+        <div class="hero-title-container">
+            <h1 class="hero-banner__title">
+                ENSEMBLE<br>
+                <span class="title-accent">VERS LE DURABLE</span>
+            </h1>
+        </div>
+        
+        <!-- 2 CADRES -->
+        <div class="hero-bottom-phrases">
+            <div class="hero-bottom-phrase">
+                <span class="phrase-icon">🌱</span>
+                <p class="phrase-text">Innovation agricole au service de la productivité durable</p>
+            </div>
+            <div class="hero-bottom-phrase">
+                <span class="phrase-icon">🤝</span>
+                <p class="phrase-text">Partenariat d'excellence avec les agriculteurs locaux</p>
+            </div>
+        </div>
+        
+        <!-- BOUTONS -->
+        <div class="hero-buttons-container">
+            <a href="#savoir-plus" class="hero-button-en-savoir">En savoir plus</a>
+            <a href="#acheter" class="hero-button-acheter">Acheter maintenant</a>
+        </div>
+    </div>
+
+    <!-- FOOTER HERO -->
+    <footer class="hero-banner__footer">
+        <p class="hero-banner__copyright">EcoArable © 2024 — L'excellence agricole réinventée</p>
+    </footer>
+</section>
+
+<!-- SECTION 2 : QUI SOMMES-NOUS - FOND HARMONISÉ TRÈS TRANSPARENT -->
+<section class="section-qui-sommes-nous">
+    <!-- MÊME FOND QUE SECTION 1 MAIS TRÈS TRANSPARENT -->
+    <div class="luxury-background-section2" aria-hidden="true">
+        <div class="luxury-particles-container-section2"></div>
+        <div class="light-effects-section2"></div>
+    </div>
+    
+    <!-- FOND D'IMAGE TRÈS TRANSPARENT -->
+    <div class="hero-banner__bg-section2" aria-hidden="true">
+        <img
+            src="{{ asset('images/image1.jpg') }}"
+            alt="Fond agricole très transparent"
+            class="hero-banner__img-section2"
+            loading="lazy"
+        >
+        <div class="hero-overlay-section2"></div>
+    </div>
+    
+    <div class="qui-sommes-container">
+        <!-- CADRE DE TEXTE LUXUEUX -->
+        <div class="qui-sommes-texte">
+            <h2>QUI SOMMES-NOUS</h2>
+            <div class="content-wrapper">
+                <p class="description">EcoArable est une plateforme dédiée à l'agriculture durable en Tunisie. Nous connectons les agriculteurs avec des équipements, des produits biologiques et des ressources pour une agriculture responsable.</p>
+                <p class="mission">Notre mission est de faciliter l'accès aux solutions agricoles durables tout en promouvant l'économie circulaire et la consommation consciente.</p>
+            </div>
+        </div>
+        
+        <!-- PHOTO LUXUEUSE -->
+        <div class="qui-sommes-photo">
+            <img 
+                src="{{ asset('images/image27.jpg') }}" 
+                alt="Agriculture durable EcoArable"
+                class="photo-image"
+            >
+            <div class="photo-badge"></div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3 : NOS SERVICES - DESIGN LUXE MARRON -->
+<section class="nos-services-luxe">
+    <h2 class="nos-services-title">NOS SERVICES</h2>
+    
+    <div class="services-luxe-container">
+        
+        <!-- Service 1 -->
+        <div class="service-luxe-block">
+            <div class="service-luxe-number">01</div>
+            
+            <div class="service-luxe-content">
+                <div class="service-luxe-visual">
+                    <img src="{{ asset('images/image24.jpg') }}" alt="Location d'équipements agricoles" class="service-luxe-image">
+                </div>
+                
+                <div class="service-luxe-details">
+                    <h3 class="service-luxe-title">Location de matériels agricoles</h3>
+                    <p class="service-luxe-description">
+                        Accédez à notre plateforme de location collaborative pour partager et louer des équipements agricoles entre professionnels. Optimisez vos investissements et réduisez les coûts grâce à notre système de location flexible et sécurisé.
+                    </p>
+                    <div class="service-luxe-tags">
+                        <span class="service-luxe-tag">Matériel professionnel</span>
+                        <span class="service-luxe-tag">Économie collaborative</span>
+                        <span class="service-luxe-tag">Réduction des coûts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-luxe-divider"></div>
+        
+        <!-- Service 2 -->
+        <div class="service-luxe-block">
+            <div class="service-luxe-number">02</div>
+            
+            <div class="service-luxe-content">
+                <div class="service-luxe-visual">
+                    <img src="{{ asset('images/image13.jpg') }}" alt="Produits biologiques" class="service-luxe-image">
+                </div>
+                
+                <div class="service-luxe-details">
+                    <h3 class="service-luxe-title">Vente de produits biologiques</h3>
+                    <p class="service-luxe-description">
+                        Connectez-vous directement avec les producteurs locaux pour acheter des produits 100% biologiques en circuit court. Notre plateforme garantit la traçabilité, la qualité et des prix équitables pour les producteurs et les consommateurs.
+                    </p>
+                    <div class="service-luxe-tags">
+                        <span class="service-luxe-tag">Produits recyclés</span>
+                        <span class="service-luxe-tag">Circuit court</span>
+                        <span class="service-luxe-tag">Traçabilité garantie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-luxe-divider"></div>
+        
+        <!-- Service 3 -->
+        <div class="service-luxe-block">
+            <div class="service-luxe-number">03</div>
+            
+            <div class="service-luxe-content">
+                <div class="service-luxe-visual">
+                    <img src="{{ asset('images/image10.jpg') }}" alt="Gestion des déchets" class="service-luxe-image">
+                </div>
+                
+                <div class="service-luxe-details">
+                    <h3 class="service-luxe-title">Gestion des déchets recyclables</h3>
+                    <p class="service-luxe-description">
+                        Valorisez vos déchets agricoles grâce à notre système de gestion intégrée. Déclarez, vendez ou recyclez vos déchets dans une démarche d'économie circulaire, tout en respectant les normes environnementales les plus strictes.
+                    </p>
+                    <div class="service-luxe-tags">
+                        <span class="service-luxe-tag">Respect environnemental</span>
+                        <span class="service-luxe-tag">Économie circulaire</span>
+                        <span class="service-luxe-tag">Valorisation des déchets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- SECTION GALERIE : 3 GRANDES PHOTOS SIMPLES -->
+<section class="simple-gallery-section">
+    <div class="simple-gallery-container">
+        <div class="simple-gallery-grid">
+            <!-- PHOTO 1 -->
+            <div class="simple-gallery-item">
+                <img src="{{ asset('images/image22.jpg') }}" alt="Équipements modernes" class="simple-gallery-photo">
+            </div>
+            
+            <!-- PHOTO 2 -->
+            <div class="simple-gallery-item">
+                <img src="{{ asset('images/image20.jpg') }}" alt="Agriculture durable" class="simple-gallery-photo">
+            </div>
+            
+            <!-- PHOTO 3 -->
+            <div class="simple-gallery-item">
+                <img src="{{ asset('images/image30.jpg') }}" alt="Client satisfait" class="simple-gallery-photo">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION TÉMOIGNAGES -->
+<section class="temoignages-eco">
+    <div class="temoignages-wrapper">
+
+        <!-- TÉMOIGNAGE 1 -->
+        <div class="temoignage-bloc">
+            <div class="temoignages-text">
+                <h2>Témoignages de nos<br>clients</h2>
+
+                <p class="temoignage-quote">
+                    « Grâce à leur diagnostic agronomique complet,
+                    nous avons réduit l'apport d'intrants de 18 %
+                    tout en augmentant le rendement. »
+                </p>
+
+                <span class="temoignage-author">– Ancien client</span>
+            </div>
+
+            <div class="temoignages-image">
+                <img src="{{ asset('images/image12.jpg') }}" alt="Agriculture durable">
+            </div>
+        </div>
+
+        <!-- TÉMOIGNAGE 2 (croisé) -->
+        <div class="temoignage-bloc inverse">
+            <div class="temoignages-image">
+                <img src="{{ asset('images/image23.jpg') }}" alt="Matériel agricole">
+            </div>
+
+            <div class="temoignages-text">
+                <p class="temoignage-quote">
+                    « L'accès à du matériel agricole performant,
+                    sans investissement excessif, a amélioré
+                    durablement notre productivité. »
+                </p>
+
+                <span class="temoignage-author">– Producteur partenaire</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SECTION CONTACT & NEWSLETTER -->
+<section id="contact-newsletter" style="background-color: #4d3a28; padding: 60px 8%; color: #f5f0e6; margin: 0; border-top: 1px solid rgba(135, 105, 75, 0.3); border-bottom: 1px solid rgba(135, 105, 75, 0.3);">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="font-family: var(--eco-font-title); font-size: 28px; color: #e8c97c; margin-bottom: 15px; letter-spacing: 0.02em;">
+                ECOARABLE AGRICULTURE
+            </h2>
+            <p style="font-family: var(--eco-font-text); font-size: 18px; color: rgba(245, 240, 230, 0.9); font-style: italic;">
+                Cultivons demain, ensemble
+            </p>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+            <!-- Contact -->
+            <div style="padding-right: 30px;">
+                <h3 style="font-family: var(--eco-font-title); font-size: 20px; color: #e8c97c; margin-bottom: 25px; letter-spacing: 0.03em;">
+                    Contact
+                </h3>
+                
+                <div style="margin-bottom: 25px;">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                        <div style="width: 40px; height: 40px; background: rgba(232, 201, 124, 0.1); border: 1px solid rgba(232, 201, 124, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e8c97c;">
+                            ✉️
+                        </div>
+                        <div>
+                            <div style="font-family: var(--eco-font-text); font-size: 14px; color: rgba(245, 240, 230, 0.7); margin-bottom: 5px;">
+                                E-mail
+                            </div>
+                            <div style="font-family: var(--eco-font-text); font-size: 16px; color: #f5f0e6;">
+                                contact@ecoarabe.com
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 12px;">
+                        <div style="width: 40px; height: 40px; background: rgba(232, 201, 124, 0.1); border: 1px solid rgba(232, 201, 124, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e8c97c;">
+                            📞
+                        </div>
+                        <div>
+                            <div style="font-family: var(--eco-font-text); font-size: 14px; color: rgba(245, 240, 230, 0.7); margin-bottom: 5px;">
+                                Téléphone
+                            </div>
+                            <div style="font-family: var(--eco-font-text); font-size: 16px; color: #f5f0e6;">
+                                +216 55 55 55 55
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Newsletter -->
+            <div style="padding-left: 30px; border-left: 1px solid rgba(135, 105, 75, 0.3);">
+                <h3 style="font-family: var(--eco-font-title); font-size: 20px; color: #e8c97c; margin-bottom: 25px; letter-spacing: 0.03em;">
+                    Newsletter
+                </h3>
+                
+                <p style="font-family: var(--eco-font-text); font-size: 15px; line-height: 1.6; color: rgba(245, 240, 230, 0.85); margin-bottom: 25px; font-weight: 300;">
+                    Abonnez-vous à notre newsletter pour recevoir des informations et notre actualité.
+                </p>
+                
+                <form class="newsletter-form" style="display: flex; flex-direction: column; gap: 15px;">
+                    <input type="email" placeholder="Adresse e-mail" style="padding: 14px 18px; border: 1px solid rgba(232, 201, 124, 0.3); border-radius: 4px; font-size: 14px; font-family: var(--eco-font-text); background: rgba(255, 255, 255, 0.08); color: #f5f0e6; transition: all 0.3s ease;" required>
+                    <button type="submit" style="align-self: flex-start; padding: 12px 30px; background: rgba(232, 201, 124, 0.2); color: #e8c97c; border: 1px solid rgba(232, 201, 124, 0.5); border-radius: 4px; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s ease; font-family: var(--eco-font-text); text-transform: uppercase; letter-spacing: 0.05em;">
+                        S'inscrire
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION FINALE : FOOTER STYLISÉ -->
+<section class="footer-section-luxe" style="background-color: #2a1f16; padding: 50px 8% 30px; color: #f5f0e6; margin: 0;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+        <!-- LOGO ET NOM -->
+        <div style="text-align: center; margin-bottom: 40px;">
+            <div style="display: flex; align-items: center; justify-content: center; gap: 15px; margin-bottom: 15px;">
+                <img src="{{ asset('images/image2.png') }}" alt="Logo EcoArable" style="height: 60px; width: auto; filter: brightness(1.1);">
+                <div>
+                    <h3 style="font-family: var(--eco-font-title); font-size: 22px; color: #e8c97c; margin: 0; letter-spacing: 0.05em;">
+                        ECOARABLE
+                    </h3>
+                    <p style="font-family: var(--eco-font-text); font-size: 12px; color: rgba(245, 240, 230, 0.7); margin: 5px 0 0; letter-spacing: 0.1em;">
+                        AGRICULTURE
+                    </p>
+                </div>
+            </div>
+            
+            <!-- NAVIGATION FOOTER -->
+            <nav style="margin: 25px 0;">
+                <ul style="list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                    <li><a href="#apropos" style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.8); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; transition: color 0.3s ease;">À PROPOS</a></li>
+                    <li><a href="#tutoriel" style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.8); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; transition: color 0.3s ease;">TUTORIEL</a></li>
+                    <li><a href="#materiels" style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.8); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; transition: color 0.3s ease;">MATÉRIELS</a></li>
+                    <li><a href="#produits" style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.8); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; transition: color 0.3s ease;">PRODUITS</a></li>
+                    <li><a href="#contact" style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.8); text-decoration: none; text-transform: uppercase; letter-spacing: 0.05em; transition: color 0.3s ease;">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+        <!-- INFORMATIONS ET LIENS -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding-top: 30px; border-top: 1px solid rgba(135, 105, 75, 0.3);">
+            <!-- INFORMATIONS -->
+            <div>
+                <h4 style="font-family: var(--eco-font-title); font-size: 16px; color: #e8c97c; margin-bottom: 20px; letter-spacing: 0.03em;">
+                    Suivez notre actualité pour ne rien manquer
+                </h4>
+                <div style="display: flex; gap: 15px; margin-top: 25px;">
+                    <a href="#" aria-label="Instagram" style="width: 36px; height: 36px; border: 1px solid rgba(232, 201, 124, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e8c97c; text-decoration: none; font-size: 14px; transition: all 0.3s ease;">◎</a>
+                    <a href="#" aria-label="Facebook" style="width: 36px; height: 36px; border: 1px solid rgba(232, 201, 124, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e8c97c; text-decoration: none; font-size: 14px; transition: all 0.3s ease;">◯</a>
+                    <a href="#" aria-label="LinkedIn" style="width: 36px; height: 36px; border: 1px solid rgba(232, 201, 124, 0.5); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #e8c97c; text-decoration: none; font-size: 14px; transition: all 0.3s ease;">◉</a>
+                </div>
+            </div>
+            
+            <!-- LIENS -->
+            <div>
+                <h4 style="font-family: var(--eco-font-title); font-size: 16px; color: #e8c97c; margin-bottom: 20px; letter-spacing: 0.03em;">
+                    Informations légales
+                </h4>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <a href="#mentions" style="font-family: var(--eco-font-text); font-size: 14px; color: rgba(245, 240, 230, 0.7); text-decoration: none; transition: color 0.3s ease;">Mentions légales</a>
+                    <a href="#confidentialite" style="font-family: var(--eco-font-text); font-size: 14px; color: rgba(245, 240, 230, 0.7); text-decoration: none; transition: color 0.3s ease;">Politique de confidentialité</a>
+                    <a href="#cgu" style="font-family: var(--eco-font-text); font-size: 14px; color: rgba(245, 240, 230, 0.7); text-decoration: none; transition: color 0.3s ease;">Conditions générales d'utilisation</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- COPYRIGHT -->
+        <div style="text-align: center; padding-top: 30px; margin-top: 40px; border-top: 1px solid rgba(135, 105, 75, 0.2);">
+            <p style="font-family: var(--eco-font-text); font-size: 13px; color: rgba(245, 240, 230, 0.5); margin: 0;">
+                EcoArable © 2024 — Tous droits réservés. Excellence agricole réinventée.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SCRIPT JS UNIFIÉ ET OPTIMISÉ -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // ===== ANIMATIONS SECTION 1 =====
+    const title = document.querySelector('.hero-title-container');
+    const header = document.querySelector('.hero-banner__header');
+    const bottomPhrases = document.querySelector('.hero-bottom-phrases');
+    const bottomButtons = document.querySelector('.hero-buttons-container');
+    
+    setTimeout(() => {
+        if (header) {
+            header.style.opacity = '1';
+            header.style.transform = 'translateY(0)';
+        }
+    }, 100);
+    
+    setTimeout(() => {
+        if (title) {
+            title.style.opacity = '1';
+            title.style.transform = 'translateY(0)';
+        }
+    }, 300);
+    
+    setTimeout(() => {
+        if (bottomPhrases) {
+            bottomPhrases.style.opacity = '1';
+            bottomPhrases.style.transform = 'translateY(0)';
+        }
+    }, 800);
+    
+    setTimeout(() => {
+        if (bottomButtons) {
+            bottomButtons.style.opacity = '1';
+            bottomButtons.style.transform = 'translateY(0)';
+        }
+    }, 1000);
+    
+    // ===== MENUS DÉROULANTS =====
+    const dropdownItems = document.querySelectorAll('.hero-banner__nav-item--dropdown');
+    dropdownItems.forEach(item => {
+        item.addEventListener('mouseenter', function() {
+            const dropdown = this.querySelector('.hero-banner__dropdown');
+            if (dropdown) {
+                dropdown.style.opacity = '1';
+                dropdown.style.visibility = 'visible';
+                dropdown.style.transform = 'translateY(0)';
+            }
+        });
+        
+        item.addEventListener('mouseleave', function() {
+            const dropdown = this.querySelector('.hero-banner__dropdown');
+            if (dropdown) {
+                dropdown.style.opacity = '0';
+                dropdown.style.visibility = 'hidden';
+                dropdown.style.transform = 'translateY(10px)';
+            }
+        });
+    });
+    
+    // ===== PARTICULES SECTION 1 =====
+    const particlesContainer = document.querySelector('.luxury-particles-container');
+    if (particlesContainer) {
+        for (let i = 0; i < 15; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'luxury-particle';
+            
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            
+            const size = Math.random() * 5 + 2;
+            particle.style.width = size + 'px';
+            particle.style.height = size + 'px';
+            
+            particle.style.opacity = Math.random() * 0.3 + 0.1;
+            particle.style.backgroundColor = Math.random() > 0.5 
+                ? 'rgba(212, 175, 55, 0.15)' 
+                : 'rgba(58, 95, 64, 0.1)';
+            
+            particle.style.animationDelay = Math.random() * 10 + 's';
+            particle.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            
+            particlesContainer.appendChild(particle);
+        }
+    }
+    
+    // ===== SECTION 2 - FOND TRÈS TRANSPARENT =====
+    const section2 = document.querySelector('.section-qui-sommes-nous');
+    
+    // Particules très transparentes pour la section 2
+    const particlesContainerSection2 = document.querySelector('.luxury-particles-container-section2');
+    if (particlesContainerSection2) {
+        for (let i = 0; i < 8; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'luxury-particle';
+            
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + '%';
+            
+            const size = Math.random() * 1.5 + 0.5;
+            particle.style.width = size + 'px';
+            particle.style.height = size + 'px';
+            
+            particle.style.opacity = Math.random() * 0.02 + 0.005;
+            particle.style.backgroundColor = Math.random() > 0.7 
+                ? 'rgba(212, 175, 55, 0.01)' 
+                : 'rgba(58, 95, 64, 0.008)';
+            
+            particle.style.animationDelay = Math.random() * 20 + 's';
+            particle.style.animationDuration = (Math.random() * 20 + 30) + 's';
+            
+            particlesContainerSection2.appendChild(particle);
+        }
+    }
+    
+    // Animation d'apparition de la section 2
+    if (section2) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Faire apparaître très légèrement le fond
+                    const bg = entry.target.querySelector('.luxury-background-section2');
+                    const bgImg = entry.target.querySelector('.hero-banner__bg-section2');
+                    
+                    if (bg) {
+                        bg.style.transition = 'opacity 3s ease';
+                        bg.style.opacity = '0.02';
+                    }
+                    
+                    if (bgImg) {
+                        bgImg.style.transition = 'opacity 3s ease';
+                        bgImg.style.opacity = '0.03';
+                    }
+                    
+                    // Animation des éléments de contenu
+                    const texte = entry.target.querySelector('.qui-sommes-texte');
+                    const photo = entry.target.querySelector('.qui-sommes-photo');
+                    
+                    if (texte) {
+                        setTimeout(() => {
+                            texte.style.opacity = '1';
+                            texte.style.transform = 'translateY(0)';
+                        }, 300);
+                    }
+                    
+                    if (photo) {
+                        setTimeout(() => {
+                            photo.style.opacity = '1';
+                            photo.style.transform = 'perspective(1000px) rotateY(-8deg) translateY(0)';
+                        }, 500);
+                    }
+                    
+                    // Arrêter d'observer après l'animation
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { 
+            threshold: 0.05,
+            rootMargin: '0px 0px -100px 0px'
+        });
+        
+        observer.observe(section2);
+    }
+});
+</script>
+{% endblock %}
